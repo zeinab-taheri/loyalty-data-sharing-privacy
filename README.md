@@ -83,9 +83,14 @@ Share region-by-tier totals only, on these conditions:
 - The partner deletes the data after the campaign
 - Any member-level use needs fresh consent: an unticked box that names the partner
 
+## The challenge to our answer
+
+Our coach pushed back on the recommendation: if the original consent wasn't fit for purpose, should the data be used at all, even as totals? It's a fair point. Aggregation cuts the risk of identifying people, but it doesn't fix weak consent. The safest route would be to ask members for fresh consent first, and treat the summary as a fallback that still needs the retailer's own sign-off.
+
 ## What I learned
 
 - "No names" doesn't mean anonymous. Combinations of ordinary fields can point to one person.
+- Reducing re-identification risk and having a lawful basis are two separate questions. Both need an answer.
 - You can cut the risk sharply and still keep most of the business value.
 - Logging every exclusion and step makes the work easy to check and defend.
 
@@ -99,7 +104,7 @@ Excel (Power Query, XLOOKUP, COUNTIFS, IFS, PivotTables, RANDBETWEEN/DEC2HEX for
 |---|---|
 | `data/safe_summary.csv` | The final shareable summary (small groups hidden) |
 | `method/excel_steps.md` | Every step I took in Excel, with formulas |
-| `images/` | Risk chart and the final summary in Excel |
+| `images/` | Re-identification risk chart |
 
 **Data note:** this repo contains no member-level data, IDs or tokens. It follows the same rule the project recommends.
 
