@@ -1,0 +1,47 @@
+region,tier,members,avg_spend_gbp,avg_orders
+East Midlands,Bronze,66,22.64,1.0
+East Midlands,Silver,<10,hidden,hidden
+East Midlands,Gold,<10,hidden,hidden
+East Midlands,Platinum,<10,hidden,hidden
+East of England,Bronze,61,26.38,1.0
+East of England,Silver,10,43.49,2.0
+East of England,Gold,<10,hidden,hidden
+East of England,Platinum,<10,hidden,hidden
+London,Bronze,1278,25.89,1.0
+London,Silver,289,52.60,2.0
+London,Gold,79,85.73,3.0
+London,Platinum,69,172.00,7.6
+North East,Bronze,31,22.29,1.0
+North East,Silver,<10,hidden,hidden
+North East,Gold,<10,hidden,hidden
+North East,Platinum,<10,hidden,hidden
+North West,Bronze,161,23.29,1.0
+North West,Silver,34,48.51,2.0
+North West,Gold,<10,hidden,hidden
+North West,Platinum,<10,hidden,hidden
+Northern Ireland,Bronze,10,18.59,1.0
+Northern Ireland,Silver,<10,hidden,hidden
+Scotland,Bronze,96,23.39,1.0
+Scotland,Silver,15,36.91,2.0
+Scotland,Gold,<10,hidden,hidden
+Scotland,Platinum,<10,hidden,hidden
+South East,Bronze,85,20.47,1.0
+South East,Silver,21,47.68,2.0
+South East,Gold,<10,hidden,hidden
+South East,Platinum,<10,hidden,hidden
+South West,Bronze,123,23.78,1.0
+South West,Silver,37,54.95,2.0
+South West,Gold,10,58.64,3.0
+South West,Platinum,<10,hidden,hidden
+Wales,Bronze,37,23.71,1.0
+Wales,Silver,<10,hidden,hidden
+Wales,Gold,<10,hidden,hidden
+Wales,Platinum,<10,hidden,hidden
+West Midlands,Bronze,419,26.41,1.0
+West Midlands,Silver,93,52.80,2.0
+West Midlands,Gold,26,72.16,3.0
+West Midlands,Platinum,25,109.96,5.0
+Yorkshire and the Humber,Bronze,328,24.00,1.0
+Yorkshire and the Humber,Silver,71,57.07,2.0
+Yorkshire and the Humber,Gold,29,87.06,3.0
+Yorkshire and the Humber,Platinum,13,139.77,5.3
